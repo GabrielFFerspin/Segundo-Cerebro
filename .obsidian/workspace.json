@@ -4,21 +4,21 @@
     "type": "split",
     "children": [
       {
-        "id": "724915800c0a98fb",
+        "id": "b32e74df1b7c4ff3",
         "type": "tabs",
         "children": [
           {
-            "id": "0c317f4b19360f31",
+            "id": "7e5944c325233e73",
             "type": "leaf",
             "state": {
               "type": "markdown",
               "state": {
-                "file": "Data Studies/Cloud/AWS/Data & Analytics/AWS Glue.md",
+                "file": "Data Studies/Big Data/Apache Kafka.md",
                 "mode": "preview",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "AWS Glue"
+              "title": "Apache Kafka"
             }
           }
         ]
@@ -215,9 +215,20 @@
       "obsidian-shellcommands:Shell commands: Custom variables": false
     }
   },
-  "active": "0c317f4b19360f31",
+  "active": "7e5944c325233e73",
   "lastOpenFiles": [
     "Dashboard_General.md",
+    "Data Studies/Cloud/AWS/Messaging & Integration/Amazon SNS.md",
+    "Data Studies/Cloud/AWS/Data & Analytics/AWS Glue.md",
+    "scratch/update_frontmatter.py",
+    "scratch",
+    "Reading/Filosofía/El mito de Sísifo - Alber Camus.md~",
+    "Reading/Filosofía/4913",
+    "Lista de Compra.md~",
+    "4913",
+    "2026-12-02.md",
+    "Data Studies/Cloud/AWS/Data & Analytics/AWS Glue.md~",
+    "Finanzas.md~",
     "Data Studies/Cloud/AWS/Amazon SageMaker/Amazon SageMaker Services.md",
     "Data Studies/Cloud/AWS/Compute/Amazon EC2 (Elastic Compute Cloud).md",
     "Data Studies/Cloud/AWS/Compute/AWS Lambda.md",
@@ -241,18 +252,7 @@
     "Data Studies/Cloud/AWS/laboratorio_redes_terraform/main.tf~",
     "Data Studies/Cloud/AWS/laboratorio_redes_terraform/00 - Guía interactiva.md",
     "Data Studies/Cloud/AWS/laboratorio_redes_terraform/06 - Terraform e infraestructura como código.md",
-    "Data Studies/Cloud/AWS/laboratorio_redes_terraform/README.md",
-    "Data Studies/Cloud/AWS/laboratorio_redes_terraform/05 - Bastion Host y ProxyJump.md",
-    "Data Studies/Cloud/AWS/laboratorio_redes_terraform/04 - VPC Peering.md",
     "app.js",
-    "Data Studies/Cloud/AWS/laboratorio_redes_terraform/terraform.tfstate.backup",
-    "Data Studies/Cloud/AWS/laboratorio_redes_terraform/lab-key.pem",
-    "Data Studies/Cloud/AWS/laboratorio_redes_terraform/terraform.tfstate",
-    "Data Studies/Cloud/AWS/laboratorio_redes_terraform/docker-compose.simulador-redes.yml",
-    "Data Studies/Cloud/AWS/laboratorio_redes_terraform/docker-compose.localstack.yml",
-    "Data Studies/Cloud/AWS/laboratorio_redes_terraform/outputs.tf",
-    "Data Studies/Cloud/AWS/laboratorio_redes_terraform/main.tf",
-    "Data Studies/Cloud/AWS/laboratorio_redes_terraform/provider.tf",
     "Data Studies/Cloud/AWS/Pasted image 20260812130040.png",
     "Data Studies/Cloud/AWS/Pasted image 20260812130035.png",
     "Data Studies/Cloud/AWS/Pasted image 20260814100325.png",
