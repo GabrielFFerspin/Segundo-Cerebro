@@ -63,7 +63,7 @@
                 "sortOrder": "alphabetical"
               },
               "icon": "lucide-search",
-              "title": "Buscar"
+              "title": "Search"
             }
           },
           {
@@ -84,8 +84,7 @@
       }
     ],
     "direction": "horizontal",
-    "width": 300,
-    "collapsed": true
+    "width": 300
   },
   "right": {
     "id": "6b00cfbf30760cd6",
@@ -215,10 +214,10 @@
       "innerlevel-sync:InnerLevel: Sync due notes": false
     }
   },
-  "active": "f481896b00882854",
+  "active": "bf9b1def435f8fae",
   "lastOpenFiles": [
-    "Data Studies/Big Data/Apache Kafka.md",
     "Dashboard_General.md",
+    "Data Studies/Big Data/Apache Kafka.md",
     "Data Studies/Cloud/AWS/Messaging & Integration/Amazon SNS.md",
     "Data Studies/Cloud/AWS/Data & Analytics/AWS Glue.md",
     "scratch/update_frontmatter.py",
