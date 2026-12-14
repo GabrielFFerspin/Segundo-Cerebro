@@ -13,8 +13,8 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "Dashboard_General.md",
-                "mode": "source",
+                "file": "Data Studies/Big Data/Apache Kafka.md",
+                "mode": "preview",
                 "source": false
               },
               "icon": "lucide-file",
@@ -79,8 +79,7 @@
               "title": "Marcadores"
             }
           }
-        ],
-        "currentTab": 1
+        ]
       }
     ],
     "direction": "horizontal",
@@ -217,7 +216,6 @@
   "active": "bf9b1def435f8fae",
   "lastOpenFiles": [
     "Dashboard_General.md",
-    "Data Studies/Big Data/Apache Kafka.md",
     "Data Studies/Cloud/AWS/Messaging & Integration/Amazon SNS.md",
     "Data Studies/Cloud/AWS/Data & Analytics/AWS Glue.md",
     "scratch/update_frontmatter.py",
@@ -246,11 +244,7 @@
     "Data Studies/Cloud/AWS/Network/Bastion Host.md",
     "Kakfa.md",
     "Journal/2026-11-25.md",
-    "Data Studies/AI Agents/LangGraph.md",
-    "Data Studies/Cloud/AWS/laboratorio_redes_terraform/01 - VPC y CIDR.md",
     "Data Studies/Cloud/AWS/laboratorio_redes_terraform/main.tf~",
-    "Data Studies/Cloud/AWS/laboratorio_redes_terraform/00 - Guía interactiva.md",
-    "Data Studies/Cloud/AWS/laboratorio_redes_terraform/06 - Terraform e infraestructura como código.md",
     "app.js",
     "Data Studies/Cloud/AWS/Pasted image 20260812130040.png",
     "Data Studies/Cloud/AWS/Pasted image 20260812130035.png",
