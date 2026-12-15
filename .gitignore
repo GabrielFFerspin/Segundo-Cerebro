@@ -29,6 +29,7 @@ wheels/
 # IDE
 .vscode/
 .idea/
+.obsidian/workspace.json
 
 # OS
 .DS_Store
