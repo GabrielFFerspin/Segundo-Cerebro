@@ -23,17 +23,22 @@ prioridad: "media"
 
 ---
 
-## 📝 Captura principal
+## 📝 Captura y Elaboración
 
-> [!tip] Lo más importante
-> *Escribe aquí la idea principal o el concepto clave en 1-2 frases*
-
-
-### 🎯 Detalles / Contenido
-
-<!-- Captura rápida del contenido sin preocuparte por formato perfecto -->
+> [!tip] 💡 Idea central (en tus palabras)
+> *Resume el concepto en 1-2 frases sin copiar texto literal*
 
 
+### 🧠 ¿Por qué es verdad / cómo funciona?
+<!-- Interrogación elaborativa: explica el mecanismo o la razón detrás de la idea -->
+
+
+### 📌 Ejemplo concreto / Contraejemplo
+<!-- Ancla la teoría a un caso real o compárala con una alternativa -->
+
+
+### 📥 Fuente / Notas en bruto
+<!-- Pega aquí citas, enlaces o apuntes rápidos sin preocuparte por el formato -->
 
 
 ---
@@ -42,191 +47,36 @@ prioridad: "media"
 
 `keyword1`, `keyword2`, `keyword3`
 
-> [!note] Para RAG
-> Estos keywords ayudarán a encontrar esta nota después
-
 ---
 
 ## 🎴 Flashcards
 
-<%*
-let contadorFlashcards = 0;
-let agregarFlashcard = true;
+<!-- Crear durante el procesamiento, no en la captura inicial -->
+> 💡 **Formato**:
+> - Inline: `¿Pregunta?::Respuesta #tags`
+> - Reversa: `Término:::Definición #tags`
+> - Cloze: `Texto con ==palabra== oculta`
 
-const crearFlashcards = await tp.system.suggester(
-    ["✅ Crear flashcards ahora", "⏭ Crear flashcards después"],
-    ["si", "no"]
-);
-
-if (crearFlashcards === "si") {
-    tR += `> 💡 **Formato**: Usa \`Pregunta::Respuesta\` para flashcards inline\n\n`;
-    
-    while (agregarFlashcard) {
-        contadorFlashcards++;
-        
-        const tipoFlashcard = await tp.system.suggester(
-            [`[${contadorFlashcards}] 📝 Básica inline (Pregunta::Respuesta)`, 
-             `[${contadorFlashcards}] 📝 Básica multilínea (con ?)`,
-             `[${contadorFlashcards}] 🔄 Reversa (Término:::Definición)`,
-             `[${contadorFlashcards}] 🧩 Cloze (==texto==)`,
-             "✅ Terminar flashcards"],
-            ["basica-inline", "basica-multilinea", "reversa", "cloze", "terminar"]
-        );
-        
-        if (tipoFlashcard === "terminar") {
-            contadorFlashcards--;
-            break;
-        }
-        
-        // BÁSICA INLINE
-        if (tipoFlashcard === "basica-inline") {
-            const pregunta = await tp.system.prompt(`[${contadorFlashcards}] 📝 Pregunta:`);
-            if (!pregunta) {
-                contadorFlashcards--;
-                break;
-            }
-            
-            const respuesta = await tp.system.prompt(`Respuesta:`);
-            const tags = await tp.system.prompt(`Tags (separados por espacio, opcional):`, "");
-            
-            if (tags) {
-                tR += `${pregunta}::${respuesta} #${tags.replace(/ /g, ' #')}\n\n`;
-            } else {
-                tR += `${pregunta}::${respuesta}\n\n`;
-            }
-        }
-        
-        // BÁSICA MULTILÍNEA
-        else if (tipoFlashcard === "basica-multilinea") {
-            const pregunta = await tp.system.prompt(`[${contadorFlashcards}] 📝 Pregunta:`);
-            if (!pregunta) {
-                contadorFlashcards--;
-                break;
-            }
-            
-            const respuesta = await tp.system.prompt(`Respuesta:`);
-            const tags = await tp.system.prompt(`Tags (opcional):`, "");
-            
-            tR += `${pregunta}\n`;
-            tR += `?\n`;
-            tR += `${respuesta}`;
-            if (tags) {
-                tR += ` #${tags.replace(/ /g, ' #')}`;
-            }
-            tR += `\n\n`;
-        }
-        
-        // REVERSA (BIDIRECCIONAL)
-        else if (tipoFlashcard === "reversa") {
-            const termino = await tp.system.prompt(`[${contadorFlashcards}] 🔄 Término/Concepto:`);
-            if (!termino) {
-                contadorFlashcards--;
-                break;
-            }
-            
-            const definicion = await tp.system.prompt(`Definición/Explicación:`);
-            const tags = await tp.system.prompt(`Tags (opcional):`, "");
-            
-            if (tags) {
-                tR += `${termino}:::${definicion} #${tags.replace(/ /g, ' #')}\n\n`;
-            } else {
-                tR += `${termino}:::${definicion}\n\n`;
-            }
-        }
-        
-        // CLOZE
-        else if (tipoFlashcard === "cloze") {
-            tR += `> 💡 Usa ==texto== para ocultar partes. Ejemplo: "El algoritmo ==QuickSort== tiene complejidad ==O(n log n)=="\n\n`;
-            
-            const textoCloze = await tp.system.prompt(`[${contadorFlashcards}] 🧩 Texto con partes ocultas (usa == ==):`);
-            if (!textoCloze) {
-                contadorFlashcards--;
-                break;
-            }
-            
-            const tags = await tp.system.prompt(`Tags (opcional):`, "");
-            
-            if (tags) {
-                tR += `${textoCloze} #${tags.replace(/ /g, ' #')}\n\n`;
-            } else {
-                tR += `${textoCloze}\n\n`;
-            }
-        }
-    }
-    
-    if (contadorFlashcards > 0) {
-        tR += `---\n\n`;
-        tR += `**📊 Total de flashcards**: ${contadorFlashcards}\n\n`;
-        tR += `> 🎯 **Para revisar**: Cmd/Ctrl+P → "Flashcards: Review flashcards"\n`;
-    }
-} else {
-    tR += `_Flashcards pendientes de crear_\n\n`;
-    tR += `> 💡 **Formato recomendado**:\n`;
-    tR += `> - Inline: \`¿Pregunta?::Respuesta #tags\`\n`;
-    tR += `> - Reversa: \`Término:::Definición #tags\`\n`;
-    tR += `> - Cloze: \`Texto con ==palabra== oculta\`\n`;
-}
-_%>
 
 ---
 
 ## ❓ Preguntas / Dudas pendientes
 
-- [ ]
-- [ ]
+- [ ] 
 
 ---
 
-## 🧩 Conexiones potenciales
-
-<!-- ¿Con qué otros temas se relaciona? Escribe rápido, ya harás los links después -->
-
--
--
-
-## 🔗 Conexiones explicadas
+## 🔗 Conexiones (con qué se relaciona y por qué)
 
 - [[ ]] — Se relaciona porque...
-
-## 🧪 Aplicación
-
-- [ ] Explicarlo sin consultar la nota
-- [ ] Resolver un caso nuevo o escribir un ejemplo
-- [ ] Compararlo con una alternativa
-- [ ] Usarlo en un proyecto
 
 ---
 
 ## ✅ Checklist procesamiento
 
-- [ ] Revisar y expandir contenido
-- [ ] Crear flashcards si es necesario
-- [ ] Hacer ejercicios relacionados
-- [ ] Conectar con otras notas ([[]])
-- [ ] Actualizar nivel de comprensión
-- [ ] Mover a vault definitivo / Cambiar status a 🌿
-
----
-
-## 💭 Notas adicionales / Ideas rápidas
-
-<!-- Zona libre para cualquier cosa que quieras capturar rápido -->
-
-
-
-
----
-
-## 📋 Metadata resumen
-
-| Campo | Valor |
-|-------|-------|
-| Capturado | <% tp.date.now("YYYY-MM-DD HH:mm") %> |
-| Área/Tema | `= this.area` |
-| Estado | `= this.status` |
-| Prioridad | `= this.prioridad` |
-| Revisión | `= this.proxima-revision` |
-| Nivel de comprensión | `= this.nivel-comprension` |
+- [ ] Reescrito con mis palabras + ejemplo concreto
+- [ ] Conectado con al menos 1 nota existente (`[[]]`)
+- [ ] Flashcards creadas (si aplica) y `status` actualizado
 
 ---
 
