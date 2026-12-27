@@ -8,8 +8,8 @@ nivel-comprension: duda
 proxima-revision: 2026-12-20
 tiempo-repaso: 10min
 prioridad: alta
-innerlevel_card_id: "obsidian-area-security-governance-2026-11-30"
-innerlevel_last_sync: 2026-11-30
+innerlevel_card_id: "obsidian-area-cloud-2026-12-27"
+innerlevel_last_sync: 2026-12-27
 ---
 
 # AWS WAF (Web Application Firewall)

@@ -8,6 +8,8 @@ nivel-comprension: duda
 proxima-revision: 2026-12-21
 tiempo-repaso: 20min
 prioridad: alta
+innerlevel_card_id: "obsidian-area-cloud-2026-12-27"
+innerlevel_last_sync: 2026-12-27
 ---
 
 # AWS Billing, Pricing, Organizations y Support

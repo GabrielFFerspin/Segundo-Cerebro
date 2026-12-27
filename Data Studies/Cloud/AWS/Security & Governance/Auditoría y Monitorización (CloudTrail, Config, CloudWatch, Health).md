@@ -8,6 +8,8 @@ nivel-comprension: duda
 proxima-revision: 2026-12-19
 tiempo-repaso: 15min
 prioridad: alta
+innerlevel_card_id: "obsidian-area-cloud-2026-12-27"
+innerlevel_last_sync: 2026-12-27
 ---
 
 # Auditoría y Monitorización (CloudTrail, Config, CloudWatch y Health)

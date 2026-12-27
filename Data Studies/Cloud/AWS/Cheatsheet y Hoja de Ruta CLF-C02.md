@@ -8,6 +8,8 @@ nivel-comprension: parcial
 proxima-revision: 2026-12-26
 tiempo-repaso: 20min
 prioridad: alta
+innerlevel_card_id: "obsidian-area-cloud-2026-12-27"
+innerlevel_last_sync: 2026-12-27
 ---
 
 # Cheatsheet y Hoja de Ruta — AWS Cloud Practitioner (CLF-C02)

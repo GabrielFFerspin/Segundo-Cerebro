@@ -9,8 +9,8 @@ tiempo-repaso: 10min
 tipo_nota: tecnica
 proxima-revision: 2026-12-21
 prioridad: alta
-innerlevel_card_id: obsidian-area-infraestructura-nube-2026-11-30
-innerlevel_last_sync: 2026-11-30
+innerlevel_card_id: "obsidian-area-cloud-2026-12-27"
+innerlevel_last_sync: 2026-12-27
 ---
 
 # Amazon EC2 (Elastic Compute Cloud)

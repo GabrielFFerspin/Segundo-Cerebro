@@ -8,6 +8,8 @@ nivel-comprension: parcial
 proxima-revision: 2026-12-19
 tiempo-repaso: 10min
 prioridad: alta
+innerlevel_card_id: "obsidian-area-cloud-2026-12-27"
+innerlevel_last_sync: 2026-12-27
 ---
 
 # Well-Architected Framework — Los 6 pilares de buenas prácticas

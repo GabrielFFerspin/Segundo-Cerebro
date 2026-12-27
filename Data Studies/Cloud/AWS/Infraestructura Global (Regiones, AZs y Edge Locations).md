@@ -8,6 +8,8 @@ nivel-comprension: duda
 proxima-revision: 2026-12-17
 tiempo-repaso: 15min
 prioridad: alta
+innerlevel_card_id: "obsidian-area-cloud-2026-12-27"
+innerlevel_last_sync: 2026-12-27
 ---
 
 # Infraestructura Global de AWS (Regiones, AZs y Edge Locations)

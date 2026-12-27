@@ -14,6 +14,8 @@ tiempo-estimado: 10min
 resultado-repaso: ""
 intervalo-dias: 7
 prioridad: alta
+innerlevel_card_id: "obsidian-area-cloud-2026-12-27"
+innerlevel_last_sync: 2026-12-27
 ---
 
 # Amazon CloudFront

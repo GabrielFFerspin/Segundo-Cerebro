@@ -8,6 +8,8 @@ nivel-comprension: duda
 proxima-revision: 2026-12-23
 tiempo-repaso: 10min
 prioridad: alta
+innerlevel_card_id: "obsidian-area-cloud-2026-12-27"
+innerlevel_last_sync: 2026-12-27
 ---
 
 # AWS Global Accelerator

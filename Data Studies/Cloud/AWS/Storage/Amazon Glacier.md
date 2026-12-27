@@ -8,8 +8,8 @@ nivel-comprension: parcial
 proxima-revision: 2026-12-25
 tiempo-repaso: 5min
 prioridad: media
-innerlevel_card_id: obsidian-area-cloud-2026-12-10
-innerlevel_last_sync: 2026-12-10
+innerlevel_card_id: "obsidian-area-cloud-2026-12-27"
+innerlevel_last_sync: 2026-12-27
 ---
 
 # Amazon Glacier
