@@ -1,14 +1,14 @@
 ---
 created: 2026-12-17
-modified: 2026-12-17
+modified: 2026-12-28
 area: Cloud
 tipo_nota: tecnica
 status: semilla
-nivel-comprension: duda
-proxima-revision: 2026-12-25
+nivel-comprension: parcial
+proxima-revision: 2027-01-04
 tiempo-repaso: 10min
 prioridad: alta
-innerlevel_card_id: "obsidian-area-cloud-2026-12-27"
+innerlevel_card_id: obsidian-area-cloud-2026-12-27
 innerlevel_last_sync: 2026-12-27
 ---
 
@@ -43,11 +43,11 @@ innerlevel_last_sync: 2026-12-27
 
 ## 🎴 Flashcards
 
-¿Qué motores relacionales son compatibles con Amazon Aurora?::Únicamente MySQL y PostgreSQL (no SQL Server ni Oracle). #aws #clf-c02 #card
+¿Qué motores relacionales son compatibles con Amazon Aurora?::Únicamente MySQL y PostgreSQL (no SQL Server ni Oracle). #aws #clf-c02 #card <!--SR:!2027-01-01,4,270-->
 
-¿Qué hace a Amazon Aurora destacar frente a Amazon RDS estándar?::Es hasta 5x más rápida que MySQL y 3x más rápida que PostgreSQL, autoescala almacenamiento automáticamente hasta 128 TB y replica 6 copias de los datos en 3 AZs. #aws #clf-c02 #card
+¿Qué hace a Amazon Aurora destacar frente a Amazon RDS estándar?::Es hasta 5x más rápida que MySQL y 3x más rápida que PostgreSQL, autoescala almacenamiento automáticamente hasta 128 TB y replica 6 copias de los datos en 3 AZs. #aws #clf-c02 #card <!--SR:!2027-01-01,4,270-->
 
-¿Cuándo elegir Amazon Aurora vs. Amazon Redshift?::Aurora es para bases de datos relacionales transaccionales (OLTP, compatible con MySQL/PostgreSQL); Redshift es un Data Warehouse para consultas analíticas complejas a escala de petabytes (OLAP). #aws #clf-c02 #card
+¿Cuándo elegir Amazon Aurora vs. Amazon Redshift?::Aurora es para bases de datos relacionales transaccionales (OLTP, compatible con MySQL/PostgreSQL); Redshift es un Data Warehouse para consultas analíticas complejas a escala de petabytes (OLAP). #aws #clf-c02 #card <!--SR:!2027-01-01,4,270-->
 
 ---
 

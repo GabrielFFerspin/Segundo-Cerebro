@@ -1,14 +1,14 @@
 ---
 created: 2026-12-17
-modified: 2026-12-17
+modified: 2026-12-28
 area: Cloud
 tipo_nota: tecnica
-status: semilla
-nivel-comprension: duda
-proxima-revision: 2026-12-22
+status: creciendo
+nivel-comprension: bien
+proxima-revision: 2027-01-04
 tiempo-repaso: 15min
 prioridad: alta
-innerlevel_card_id: "obsidian-area-cloud-2026-12-27"
+innerlevel_card_id: obsidian-area-cloud-2026-12-27
 innerlevel_last_sync: 2026-12-27
 ---
 
@@ -54,13 +54,13 @@ Ambos son **herramientas de automatización de AWS que reducen el time-to-market
 
 ## 🎴 Flashcards
 
-¿Cuáles son los 4 tipos oficiales de balanceadores en Elastic Load Balancing (ELB)?::Application Load Balancer (ALB, Capa 7), Network Load Balancer (NLB, Capa 4), Gateway Load Balancer (GWLB, Capa 3) y Classic Load Balancer (legacy). #aws #clf-c02 #card
+¿Cuáles son los 4 tipos oficiales de balanceadores en Elastic Load Balancing (ELB)?::Application Load Balancer (ALB, Capa 7), Network Load Balancer (NLB, Capa 4), Gateway Load Balancer (GWLB, Capa 3) y Classic Load Balancer (legacy). #aws #clf-c02 #card <!--SR:!2027-01-01,4,270-->
 
-¿Qué diferencia hay entre Application Load Balancer (ALB) y Network Load Balancer (NLB)?::ALB opera en Capa 7 (HTTP/HTTPS, enrutamiento inteligente por ruta/host); NLB opera en Capa 4 (TCP/UDP) para rendimiento extremo y latencia ultrabaja. #aws #clf-c02 #card
+¿Qué diferencia hay entre Application Load Balancer (ALB) y Network Load Balancer (NLB)?::ALB opera en Capa 7 (HTTP/HTTPS, enrutamiento inteligente por ruta/host); NLB opera en Capa 4 (TCP/UDP) para rendimiento extremo y latencia ultrabaja. #aws #clf-c02 #card <!--SR:!2026-12-31,3,250-->
 
-¿Qué hace AWS Elastic Beanstalk?::Es un servicio PaaS que abstrae la infraestructura para que los desarrolladores desplieguen aplicaciones web subiendo solo su código, mientras AWS gestiona aprovisionamiento, balanceo de carga, autoescalado y monitorización. #aws #clf-c02 #card
+¿Qué hace AWS Elastic Beanstalk?::Es un servicio PaaS que abstrae la infraestructura para que los desarrolladores desplieguen aplicaciones web subiendo solo su código, mientras AWS gestiona aprovisionamiento, balanceo de carga, autoescalado y monitorización. #aws #clf-c02 #card <!--SR:!2027-01-01,4,270-->
 
-¿Qué DOS herramientas de automatización de AWS aceleran el despliegue de aplicaciones y reducen el time-to-market?::AWS Elastic Beanstalk (subir código sin gestionar infraestructura) y AWS CloudFormation (Infraestructura como Código con plantillas versionables). #aws #clf-c02 #card
+¿Qué DOS herramientas de automatización de AWS aceleran el despliegue de aplicaciones y reducen el time-to-market?::AWS Elastic Beanstalk (subir código sin gestionar infraestructura) y AWS CloudFormation (Infraestructura como Código con plantillas versionables). #aws #clf-c02 #card <!--SR:!2027-01-01,4,270-->
 
 ---
 

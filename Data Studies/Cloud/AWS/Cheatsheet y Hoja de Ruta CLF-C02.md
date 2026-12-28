@@ -1,14 +1,14 @@
 ---
 created: 2026-12-17
-modified: 2026-12-17
+modified: 2026-12-28
 area: Cloud
 tipo_nota: tecnica
 status: semilla
 nivel-comprension: parcial
-proxima-revision: 2026-12-26
+proxima-revision: 2026-12-31
 tiempo-repaso: 20min
 prioridad: alta
-innerlevel_card_id: "obsidian-area-cloud-2026-12-27"
+innerlevel_card_id: obsidian-area-cloud-2026-12-27
 innerlevel_last_sync: 2026-12-27
 ---
 

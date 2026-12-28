@@ -1,14 +1,14 @@
 ---
 created: 2026-12-17
-modified: 2026-12-17
+modified: 2026-12-28
 area: Cloud
 tipo_nota: tecnica
-status: semilla
-nivel-comprension: duda
-proxima-revision: 2026-12-21
+status: creciendo
+nivel-comprension: bien
+proxima-revision: 2027-01-04
 tiempo-repaso: 20min
 prioridad: alta
-innerlevel_card_id: "obsidian-area-cloud-2026-12-27"
+innerlevel_card_id: obsidian-area-cloud-2026-12-27
 innerlevel_last_sync: 2026-12-27
 ---
 
@@ -82,15 +82,15 @@ Para asignar costes por departamento, proyecto o centro de costes existen **dos 
 
 ## 🎴 Flashcards
 
-¿Cómo puedes reducir la factura mensual si tienes varias cuentas standalone de AWS?::Añadiéndolas a una AWS Organization y usando Consolidated Billing para combinar el uso y acceder a descuentos por volumen (tiered discounts). #aws #clf-c02 #card
+¿Cómo puedes reducir la factura mensual si tienes varias cuentas standalone de AWS?::Añadiéndolas a una AWS Organization y usando Consolidated Billing para combinar el uso y acceder a descuentos por volumen (tiered discounts). #aws #clf-c02 #card <!--SR:!2026-12-31,3,250-->
 
-¿Qué DOS estrategias ayudan a identificar y separar costes por departamento en AWS?::Usar etiquetas (Cost Allocation Tags) en los recursos y usar múltiples cuentas de AWS (una por departamento). #aws #clf-c02 #card
+¿Qué DOS estrategias ayudan a identificar y separar costes por departamento en AWS?::Usar etiquetas (Cost Allocation Tags) en los recursos y usar múltiples cuentas de AWS (una por departamento). #aws #clf-c02 #card <!--SR:!2027-01-01,4,270-->
 
-¿Qué servicio de AWS permite probar soluciones de software de terceros (ej. e-commerce) con free trials antes de usarlas a largo plazo?::AWS Marketplace (no confundir con AWS Service Catalog, que es un catálogo interno de plantillas aprobadas por tu empresa). #aws #clf-c02 #card
+¿Qué servicio de AWS permite probar soluciones de software de terceros (ej. e-commerce) con free trials antes de usarlas a largo plazo?::AWS Marketplace (no confundir con AWS Service Catalog, que es un catálogo interno de plantillas aprobadas por tu empresa). #aws #clf-c02 #card <!--SR:!2027-01-01,4,270-->
 
-¿Qué herramienta de AWS Support permite crear y gestionar casos de soporte de forma programática?::AWS Support API (disponible desde el plan Business Support en adelante). #aws #clf-c02 #card
+¿Qué herramienta de AWS Support permite crear y gestionar casos de soporte de forma programática?::AWS Support API (disponible desde el plan Business Support en adelante). #aws #clf-c02 #card <!--SR:!2026-12-31,3,250-->
 
-¿Qué opción de compra de EC2 soporta casi todos los escenarios BYOL (Bring Your Own License) por socket o core?::EC2 Dedicated Hosts, porque te da un servidor físico dedicado con visibilidad de sockets y cores (Dedicated Instances no da esa visibilidad). #aws #clf-c02 #card
+¿Qué opción de compra de EC2 soporta casi todos los escenarios BYOL (Bring Your Own License) por socket o core?::EC2 Dedicated Hosts, porque te da un servidor físico dedicado con visibilidad de sockets y cores (Dedicated Instances no da esa visibilidad). #aws #clf-c02 #card <!--SR:!2026-12-31,3,250-->
 
 ---
 

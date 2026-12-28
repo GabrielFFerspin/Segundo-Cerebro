@@ -1,15 +1,15 @@
 ---
 area: Cloud
 created: 2025-11-20
-modified: 2026-12-17
-nivel-comprension: parcial
+modified: 2026-12-28
+nivel-comprension: bien
 dias-para-revision: 2
 status: creciendo
 tiempo-repaso: 10min
 tipo_nota: tecnica
-proxima-revision: 2026-12-21
+proxima-revision: 2027-01-04
 prioridad: alta
-innerlevel_card_id: "obsidian-area-cloud-2026-12-27"
+innerlevel_card_id: obsidian-area-cloud-2026-12-27
 innerlevel_last_sync: 2026-12-27
 ---
 
@@ -161,45 +161,36 @@ La conexión con Docker es interesante: puedo crear una imagen Docker con todo m
 
 > 💡 **Formato**: Usa `Pregunta::Respuesta` para flashcards inline
 
-¿Qué es Amazon EC2?::Servicio de máquinas virtuales de AWS que proporciona capacidad de computación escalable en la nube #aws #card
-<!--SR:!2026-01-26,4,270-->
+¿Qué es Amazon EC2?::Servicio de máquinas virtuales de AWS que proporciona capacidad de computación escalable en la nube #aws #card <!--SR:!2027-01-09,12,270-->
 
-¿Qué es una AMI en EC2?::Amazon Machine Image, plantilla que contiene SO, aplicaciones y configuraciones para lanzar instancias #ami #card
-<!--SR:!2026-01-26,4,270-->
+¿Qué es una AMI en EC2?::Amazon Machine Image, plantilla que contiene SO, aplicaciones y configuraciones para lanzar instancias #ami #card <!--SR:!2027-01-12,15,290-->
 
-¿Cuál es la diferencia entre Security Groups y NACLs?::Security Groups son stateful y operan a nivel de instancia, NACLs son stateless y operan a nivel de subnet #networking #seguridad #card
-<!--SR:!2026-01-23,1,230-->
+¿Cuál es la diferencia entre Security Groups y NACLs?::Security Groups son stateful y operan a nivel de instancia, NACLs son stateless y operan a nivel de subnet #networking #seguridad #card <!--SR:!2026-12-31,3,250-->
 
 Tipos de instancia EC2
 ?
-t3/t4 (propósito general), c5/c6 (computación), r5/r6 (memoria), p3/p4 (GPU), m5 (balanceado) #instancias #card
-<!--SR:!2026-01-26,4,270--> 
+t3/t4 (propósito general), c5/c6 (computación), r5/r6 (memoria), p3/p4 (GPU), m5 (balanceado) #instancias #card <!--SR:!2027-01-11,14,290--> 
 
 Amazon EC2 ofrece ==On-Demand== para pago por uso sin compromiso, ==Reserved Instances== con ahorro hasta 70% con compromiso 1-3 años, y ==Spot Instances== con hasta 90% descuento usando capacidad no utilizada #pricing #card
 <!--SR:!2026-01-25,3,250!2026-01-26,4,270!2026-01-26,4,270--> 
 
-EBS:::Elastic Block Store, almacenamiento en bloque persistente que se conecta a instancias EC2 y permite snapshots #storage #ebs #card
-<!--SR:!2026-01-25,3,250!2026-01-25,3,250-->
+EBS:::Elastic Block Store, almacenamiento en bloque persistente que se conecta a instancias EC2 y permite snapshots #storage #ebs #card <!--SR:!2027-01-08,11,270!2027-01-08,11,270-->
 
-¿Qué instancias usarías para entrenar modelos de deep learning?::Instancias p3 o p4 que tienen GPUs NVIDIA optimizadas para ML/AI #ml #gpu #card
-<!--SR:!2026-01-26,4,270-->
+¿Qué instancias usarías para entrenar modelos de deep learning?::Instancias p3 o p4 que tienen GPUs NVIDIA optimizadas para ML/AI #ml #gpu #card <!--SR:!2027-01-07,10,270-->
 
-¿Los datos en una instancia EC2 persisten cuando la detienes (stop)?::Los datos en EBS sí persisten, pero los datos en instance store (almacenamiento efímero) se pierden #storage #persistencia #card
-<!--SR:!2026-01-26,4,270-->
+¿Los datos en una instancia EC2 persisten cuando la detienes (stop)?::Los datos en EBS sí persisten, pero los datos en instance store (almacenamiento efímero) se pierden #storage #persistencia #card <!--SR:!2027-01-12,15,290-->
 
-Security Group:::Firewall virtual a nivel de instancia que controla tráfico inbound/outbound de forma stateful #security #networking #card
-<!--SR:!2026-01-26,4,270!2026-01-23,1,230-->
+Security Group:::Firewall virtual a nivel de instancia que controla tráfico inbound/outbound de forma stateful #security #networking #card <!--SR:!2027-01-13,16,290!2026-12-31,3,250-->
 
-¿Cuándo usarías Spot Instances?::Para cargas de trabajo interrumpibles como procesamiento batch, entrenamiento de modelos, análisis de datos donde puedes tolerar interrupciones #spot #pricing #card
-<!--SR:!2026-01-26,4,270-->
+¿Cuándo usarías Spot Instances?::Para cargas de trabajo interrumpibles como procesamiento batch, entrenamiento de modelos, análisis de datos donde puedes tolerar interrupciones #spot #pricing #card <!--SR:!2027-01-11,14,290-->
 
 
 
 **📊 Total de flashcards**: 12
 
-¿Qué diferencia hay entre EC2 Dedicated Hosts y Dedicated Instances para licencias BYOL?::Dedicated Hosts entrega un servidor físico dedicado con visibilidad de sockets y cores (soporta casi cualquier BYOL); Dedicated Instances usa hardware dedicado pero sin visibilidad de sockets/cores. #aws #ec2 #clf-c02 #card
+¿Qué diferencia hay entre EC2 Dedicated Hosts y Dedicated Instances para licencias BYOL?::Dedicated Hosts entrega un servidor físico dedicado con visibilidad de sockets y cores (soporta casi cualquier BYOL); Dedicated Instances usa hardware dedicado pero sin visibilidad de sockets/cores. #aws #ec2 #clf-c02 #card <!--SR:!2027-01-01,4,270-->
 
-En el Modelo de Responsabilidad Compartida, ¿quién parchea el sistema operativo de las instancias Amazon EC2?::El cliente (Seguridad EN la nube). AWS parchea solo el hardware físico, la red subyacente y el hipervisor. #aws #ec2 #clf-c02 #card
+En el Modelo de Responsabilidad Compartida, ¿quién parchea el sistema operativo de las instancias Amazon EC2?::El cliente (Seguridad EN la nube). AWS parchea solo el hardware físico, la red subyacente y el hipervisor. #aws #ec2 #clf-c02 #card <!--SR:!2027-01-01,4,270-->
 
 ## 🧪 Autoevaluación rápida (CLF-C02)
 

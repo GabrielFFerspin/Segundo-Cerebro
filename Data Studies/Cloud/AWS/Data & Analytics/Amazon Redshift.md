@@ -1,18 +1,14 @@
 ---
 created: 2026-09-04
-modified: 2026-12-17
+modified: 2026-12-28
 area: Cloud
 tipo_nota: tecnica
 status: creciendo
-nivel-comprension: parcial
-proxima-revision: 2026-12-25
-ultima-revision: 2026-09-04
-veces-revisado: 0
+nivel-comprension: bien
+proxima-revision: 2027-01-27
 tiempo-repaso: 10min
-resultado-repaso: ""
-intervalo-dias: 7
 prioridad: alta
-innerlevel_card_id: "obsidian-area-cloud-2026-12-27"
+innerlevel_card_id: obsidian-area-cloud-2026-12-27
 innerlevel_last_sync: 2026-12-27
 ---
 
@@ -32,8 +28,6 @@ innerlevel_last_sync: 2026-12-27
 
 
 ### 🎯 Detalles / Contenido
-
-<!-- Captura rápida del contenido sin preocuparte por formato perfecto -->
 
 Se utiliza para:
 
@@ -63,9 +57,9 @@ A diferencia de Athena y RDS *(Clave Examen CLF-C02 — Q54)*:
 
 ## 🎴 Flashcards
 
-¿Qué servicio de AWS está diseñado específicamente para Data Warehousing en la nube?::Amazon Redshift, un servicio de data warehouse gestionado para ejecutar consultas analíticas SQL complejas a escala de petabytes (OLAP). #aws #redshift #clf-c02 #card
+¿Qué servicio de AWS está diseñado específicamente para Data Warehousing en la nube?::Amazon Redshift, un servicio de data warehouse gestionado para ejecutar consultas analíticas SQL complejas a escala de petabytes (OLAP). #aws #redshift #clf-c02 #card <!--SR:!2027-01-01,4,270-->
 
-¿Por qué NO elegir Amazon RDS cuando el enunciado pide un Data Warehouse?::Porque RDS está optimizado para cargas transaccionales (OLTP), mientras que Amazon Redshift está optimizado para Data Warehousing y analítica masiva (OLAP). #aws #redshift #clf-c02 #card
+¿Por qué NO elegir Amazon RDS cuando el enunciado pide un Data Warehouse?::Porque RDS está optimizado para cargas transaccionales (OLTP), mientras que Amazon Redshift está optimizado para Data Warehousing y analítica masiva (OLAP). #aws #redshift #clf-c02 #card <!--SR:!2027-01-01,4,270-->
 
 ## 🧪 Autoevaluación rápida (CLF-C02)
 
@@ -84,65 +78,8 @@ A diferencia de Athena y RDS *(Clave Examen CLF-C02 — Q54)*:
 > - Cloze: `Texto con ==palabra== oculta`
 ---
 
-## ❓ Preguntas / Dudas pendientes
-
-- [ ]
-- [ ]
-
----
-
-## 🧩 Conexiones potenciales
-
-<!-- ¿Con qué otros temas se relaciona? Escribe rápido, ya harás los links después -->
-
--
--
-
----
-
-## ✅ Checklist procesamiento
-
-- [ ] Revisar y expandir contenido
-- [ ] Crear flashcards si es necesario
-- [ ] Hacer ejercicios relacionados
-- [ ] Conectar con otras notas ([[]])
-- [ ] Actualizar nivel de comprensión
-- [ ] Mover a vault definitivo / Cambiar status a 🌿
-
 ---
 
 ## 💭 Notas adicionales / Ideas rápidas
 
-<!-- Zona libre para cualquier cosa que quieras capturar rápido -->
-
-
-
-
----
-
-## 📋 Metadata resumen
-
-| Campo | Valor |
-|-------|-------|
-| Capturado | 2026-09-04 14:45 |
-| Área/Tema | `= this.area` |
-| Estado | `= this.status` |
-| Prioridad | `= this.prioridad` |
-| Revisión | `= this.proxima-revision` |
-| Nivel de comprensión | `= this.nivel-comprension` |
-
----
-
-#pendiente-procesar #captura-rapida
-
-
-## 🧪 Aplicación
-
-- [ ] Explicarlo sin consultar la nota
-- [ ] Resolver un caso nuevo o escribir un ejemplo
-- [ ] Compararlo con una alternativa
-- [ ] Usarlo en un proyecto
-
-## 🔗 Conexiones explicadas
-
-- [[ ]] — Se relaciona porque...
+El Amazon Redshift es simplemente una manera de almacenamiento de datos masivos para análisis OLAP, distinto de OLTP que son para almacenamiento de datos transaccionales como lo que hace AWS Redshift.
