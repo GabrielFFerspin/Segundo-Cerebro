@@ -1,8 +1,6 @@
 ---
 innerlevel_card_id: "obsidian-area-databricks-2026-12-29"
 innerlevel_last_sync: 2026-12-29
----
----
 created: 2026-12-15
 modified: 2026-12-15
 area: Databricks
@@ -17,8 +15,6 @@ tiempo-repaso: 10min
 prioridad: alta
 cards-deck: Databricks
 origen: Curso Data Ingestion with Lakeflow Connect
-innerlevel_card_id: "obsidian-area-databricks-2026-12-27"
-innerlevel_last_sync: 2026-12-27
 ---
 
 # Lakeflow Connect para ingesta de datos empresariales

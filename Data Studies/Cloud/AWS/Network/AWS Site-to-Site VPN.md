@@ -1,8 +1,6 @@
 ---
 innerlevel_card_id: "obsidian-area-cloud-2026-12-29"
 innerlevel_last_sync: 2026-12-29
----
----
 created: 2026-08-14
 modified: 2026-12-17
 area: Cloud
@@ -17,8 +15,6 @@ estado: "pendiente"
 resultado-repaso: ""
 intervalo-dias: 7
 prioridad: alta
-innerlevel_card_id: "obsidian-area-cloud-2026-12-27"
-innerlevel_last_sync: 2026-12-27
 ---
 
 # AWS Site-to-Site VPN

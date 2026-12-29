@@ -1,8 +1,6 @@
 ---
 innerlevel_card_id: "obsidian-area-cloud-2026-12-29"
 innerlevel_last_sync: 2026-12-29
----
----
 created: 2026-12-17
 modified: 2026-12-17
 area: Cloud
@@ -12,8 +10,6 @@ nivel-comprension: duda
 proxima-revision: 2026-12-18
 tiempo-repaso: 20min
 prioridad: alta
-innerlevel_card_id: "obsidian-area-cloud-2026-12-27"
-innerlevel_last_sync: 2026-12-27
 ---
 
 # AWS CAF, Estrategias de Migración (7 Rs) y Disaster Recovery
