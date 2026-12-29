@@ -1,4 +1,8 @@
 ---
+innerlevel_card_id: "obsidian-area-cloud-2026-12-29"
+innerlevel_last_sync: 2026-12-29
+---
+---
 cards-deck: Nube::Ventajas-Desventajas
 tipo_nota: tecnica
 area: Cloud

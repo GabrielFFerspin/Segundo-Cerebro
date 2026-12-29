@@ -12,8 +12,8 @@ tags:
   - 2026-05-20
 proxima-revision: 2026-12-28
 prioridad: media
-innerlevel_card_id: obsidian-area-machine-learning-2026-11-04
-innerlevel_last_sync: 2026-11-04
+innerlevel_card_id: "obsidian-area-machine-learning-2026-12-29"
+innerlevel_last_sync: 2026-12-29
 ---
 
 # Model Evaluation
