@@ -30,6 +30,8 @@ wheels/
 .vscode/
 .idea/
 .obsidian/workspace.json
+.obsidian/plugins/innerlevel-sync/data.json
+.obsidian/plugins/obsidian-spaced-repetition/data.json
 
 # OS
 .DS_Store
